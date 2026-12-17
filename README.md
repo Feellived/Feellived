@@ -11,7 +11,8 @@
 - 🧬 **서울대 항체·면역학 연구실** — AlphaFold3 계열 구조 예측 모델이 항체–항원 결합 자리를 어떻게 정하는지 통제 실험으로 규명하고, 정답 구조를 참조하지 않는 결합 자리 예측·재도킹 파이프라인을 구축했습니다.
 - 🧫 **고려대 RNA 대사 및 세포 신호 전달 연구실** — mTORC1 중심의 암세포 신호 전달, 종양 미세 환경 연구 과정에서 단백질, 전사체 정량 실험을 진행했습니다.
 - 💊 **데이터 분석/AI 학회 투빅스(ToBig's) 25기** — 25기 운영 부장으로 동아리를 이끌었습니다. <br>1) Computer vision, OCR, LLM을 이용한 복약지도 서비스 **PILLAR** <br>2) ADMET 예측 모델의 입력 표현·상태 변화에 따른 예측 불안정성을 신뢰성 신호로 검증한 연구 **MIST**
-- 📊 **FNC entertainment 산학 연구 프로젝트** — 기획 의도와 팬 반응 사이의 괴리도 측정 플랫폼을 제작했습니다. 유튜브 댓글 데이터 수집부터 모델 학습, 웹 데모 배포까지 완료했습니다.
+- 📊 **FNC entertainment 산학 연구 프로젝트** — 기획 의도와 팬 반응 사이의 괴리도 측정 플랫폼을 제작했습니다. 유튜브 댓글 데이터 수집부터 모델 학습, 웹 데모 배포까지 완료했고, 이 방법으로 **특허를 출원**했습니다(출원번호 10-2026-0260412).
+- 📱 **직접 만들어 운영하는 서비스** — 기획부터 명세, 구현, 검사, 배포까지 혼자 진행한 웹·앱 프로젝트입니다. 모의 법정 웹 **판사님 얘가요**를 운영 중이고, 러닝 코스 앱 **Runvas**와 커플 앱 **꽁냥**을 만들고 있습니다.
 
 ---
 
@@ -62,6 +63,17 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+
+**Web / App**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
 
 **Cheminformatics**
 
@@ -162,8 +174,55 @@ MSA의 **깊이(서열 수)를 고정한 채 구성원만 다시 뽑는** 설계
 - 밴드 8팀 유튜브 댓글 **107,505건** 으로 기준선을 세우고, 대상 곡 댓글 4,000건의 라벨 분포를 상대강도(lift)로 비교
 - 기획안이 의도한 메시지 3개 중 **1개만 전달** 됐음을 정량 규명 — 가장 힘준 ‘밴드·정체성’은 `×0.99` 로 누수
 - 의도하지 않은 ‘연주·악기’가 `×1.75` 로 최대 반응 → 기획 피드백 루프로 환원
+- **특허 출원** — 「아티스트 앨범 기획 의도와 팬 반응 간 괴리 분석 및 차기 앨범 기획 지원을 위한 인공지능 시스템, 방법 및 컴퓨터 프로그램」 (출원번호 10-2026-0260412, 2026.12.14, 출원인 고려대학교 산학협력단)
 
 > `NLP` `제로샷 분류` `임베딩` `Python` `pandas`
+
+---
+
+## 📱 Apps & Services
+
+### ⚖️ 판사님 얘가요 — AI 판사가 실제 판례로 판결하는 모의 법정
+
+`기획·개발·운영` · **[yaegayo.com](https://yaegayo.com)** · 저장소 비공개
+
+연인·친구·가족의 사소한 다툼을 양쪽이 각자 진술하면, AI 판사가 실제 판례를 빌려 진지한 법원 문체로 판결합니다.
+
+```
+소장(원고) → 소환장 링크 → 답변서(피고) → 선고 장면 → 판결문(과실 비율·주문·이유·인용 판례)
+```
+
+- **판례 카드 1,928장** — 대법원과 각급 법원의 실제 판례를 일상 다툼에 빌려 쓸 수 있게 정리하고, 사건에 맞는 카드만 골라 인용 (맞는 판례가 없으면 인용 없이 판단)
+- **로그인 없는 구조** — 원고용·피고용 비밀 링크로만 사건을 열고, 7일 뒤 자동 삭제
+- **명세 먼저** — 기능마다 명세를 쓰고 구현, 단위 검사와 휴대폰·PC 크기 브라우저 검사를 통과해야 병합
+- 판결 엔진은 교체 가능한 인터페이스로 두어, 개발과 검사는 가짜 판사로 진행
+
+> `Next.js` `TypeScript` `Postgres` `Claude API` `Vercel` `Playwright`
+
+### 🏃 Runvas 런버스 — 동네 길로 그리는 GPS 그림 러닝 코스
+
+`기획·개발` · 개발 중 · 저장소 비공개
+
+달리고 나면 지도 위에 그림이 남는 러닝 코스 앱입니다. 모양을 먼저 고르지 않아도 지금 있는 동네에서 잘 나오는 모양을 추천합니다.
+
+- 한국 OSM 보행 도로 위에서 모양에 맞는 코스를 찾는 **코스 엔진**을 직접 구현
+- SVG 한 장으로 새 모양을 추가하는 도구
+
+> `Expo` `React Native` `FastAPI` `OpenStreetMap`
+
+### 🐱 꽁냥 — 가까이 있는 시간만큼 자라는 커플 앱
+
+`기획·개발` · 개발 중 · 저장소 비공개
+
+연인이 가까이 있는 시간만큼 둘의 캐릭터가 자라는 앱입니다.
+
+> `Expo` `React Native` `Supabase`
+
+### 🎉 TOBIG'S Homecoming Day 2026 — 행사 웹 초대장과 라이브 페이지
+
+`운영부 기획·개발` · **[Feellived/tobigs-homecoming-2026](https://github.com/Feellived/tobigs-homecoming-2026)**
+
+동아리 홈커밍 행사의 웹 초대장과 당일 라이브 페이지, 행사 정보를 근거로 답하는 도우미 챗봇을 만들어 운영했습니다.
 
 ---
 
